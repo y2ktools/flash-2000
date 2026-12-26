@@ -1,0 +1,84 @@
+{
+  "expo": {
+    "name": "flash 2000",
+    "slug": "flash-2000",
+    "owner": "y2k-tools",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "tools.y2k.flash2000",
+      "infoPlist": {
+        "ExpoLocalization_supportsRTL": false,
+        "CFBundleLocalizations": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "it",
+          "pt",
+          "zh-Hans",
+          "zh-Hant",
+          "ja",
+          "ko",
+          "ar",
+          "he"
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "tools.y2k.flash2000",
+      "versionCode": 1,
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.VIBRATE",
+        "android.permission.WRITE_SETTINGS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "./plugins/withShortCmakePaths",
+      "./plugins/withNoReleaseInternet",
+      "expo-status-bar",
+      [
+        "expo-localization",
+        {
+          "supportsRTL": false,
+          "supportedLocales": [
+            "en",
+            "es",
+            "de",
+            "fr",
+            "it",
+            "pt",
+            "zh-Hans",
+            "zh-Hant",
+            "ja",
+            "ko",
+            "ar",
+            "he"
+          ]
+        }
+      ]
+    ],
+    "extra": {
+      "supportsRTL": false,
+      "eas": {
+        "projectId": "23524e06-e897-4b99-9453-36a8f2ddc24c"
+      }
+    }
+  }
+}

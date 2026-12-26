@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application>
+    <!-- The torch's auto-off alarm (TorchOffReceiver.kt). Not exported: only our own alarm reaches it. -->
+    <receiver android:name="expo.modules.torch.TorchOffReceiver" android:exported="false" />
+  </application>
+</manifest>
