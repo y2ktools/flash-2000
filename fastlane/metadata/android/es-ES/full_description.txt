@@ -1,0 +1,26 @@
+flash 2000 es una linterna y luz de pantalla sencilla y sin anuncios: sin rastreo, sin recopilación de datos y sin permisos.
+
+Dos luces independientes, fáciles de encontrar al tacto en la oscuridad:
+• linterna: el LED del teléfono, regulable en los dispositivos compatibles (Android 13+). mantén pulsado en cualquier lugar para encenderla o apagarla.
+• luz de pantalla: toda la pantalla como luz suave, en blanco, rojo o cualquier color personalizado. toca en cualquier lugar para encenderla o apagarla.
+
+Cada luz tiene su propio control de brillo en el borde de la pantalla.
+
+También incluye:
+• brújula: rumbo magnético con compensación de inclinación.
+• nivel: nivel de línea discreto para comprobar ángulos.
+• apagado automático (Android): apaga la linterna sola para no agotar la batería.
+• inicio configurable: abre la app con la linterna encendida, la luz de pantalla encendida o ambas apagadas.
+• 12 idiomas: español, inglés, alemán, francés, italiano, portugués, chino (simplificado y tradicional), japonés, coreano, árabe y hebreo.
+
+Nota sobre traducciones: inglés y español han sido revisados por un hablante nativo; el resto de los idiomas están pendientes de revisión nativa.
+
+Privacidad y permisos:
+• sin anuncios
+• sin analíticas ni rastreo
+• sin acceso a internet (la versión de Android ni siquiera incluye el permiso INTERNET)
+• sin permisos: ni siquiera la cámara para usar la linterna
+• todos los ajustes se guardan localmente en tu teléfono
+
+Código fuente (licencia MIT): https://github.com/y2ktools/flash-2000
+Hecho por y2k.tools

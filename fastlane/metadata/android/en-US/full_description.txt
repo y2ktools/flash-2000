@@ -1,0 +1,26 @@
+flash 2000 is a simple, ad-free flashlight and screen light with no tracking, no data collection, and no permissions.
+
+Two independent lights, easy to find by touch in the dark:
+• torch: your phone's LED, dimmable on phones that support it (Android 13+). long-press anywhere to switch it.
+• screen light: your whole screen as a soft light, in white, red, or any custom color. tap anywhere to switch it.
+
+Each light has its own brightness slider along the edge of the screen.
+
+Also included:
+• compass: tilt-corrected magnetic heading in the top corner.
+• level: compact line level when you need to check an angle.
+• auto-off timer (Android): turn the torch off automatically so it doesn't drain your battery.
+• start-up choice: open with the torch on, the screen light on, or both off.
+• 12 languages: english, spanish, german, french, italian, portuguese, chinese (simplified & traditional), japanese, korean, arabic, and hebrew.
+
+Note on translations: english and spanish have been reviewed by a native speaker; the other languages are still awaiting native-speaker review.
+
+Privacy & permissions:
+• no ads
+• no analytics or tracking
+• no network access (the Android release build does not even include the INTERNET permission)
+• no permissions: not even camera for the torch
+• all settings stay locally on your phone
+
+Source code (MIT license): https://github.com/y2ktools/flash-2000
+Made by y2k.tools
