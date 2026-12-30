@@ -92,3 +92,5 @@ node scripts/licenses.js             # regenerate licenses.js: before every rele
 ## Git
 
 `/android`, `/ios` and `modules/*/android/build/`, `modules/*/ios/build/` are gitignored. If the changed-files count in the editor looks huge, build output is probably leaking: check `git status -uall`.
+
+Before running `eas build`, remember EAS skips gitignored files when archiving, so untracked local folders/notes (e.g. `store/`, `closed-testing/`) will be uploaded unless listed in `.gitignore` or `.easignore`.
